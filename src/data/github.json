@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:37:46.246Z",
+  "generatedAt": "2026-12-21T07:24:47.032Z",
   "user": {
     "login": "Devligan",
     "name": "Sriharsha Challangi",
@@ -17,49 +17,49 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "score": 6.323336517686181,
+      "score": 6.323163294045137,
       "repos": 11,
       "pct": 100
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "score": 1.6712187828288085,
+      "score": 1.671144246736747,
       "repos": 2,
       "pct": 26
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "score": 1.6238491322394732,
+      "score": 1.6238073524543404,
       "repos": 5,
       "pct": 26
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "score": 0.9422979196650064,
+      "score": 0.9422690208310749,
       "repos": 5,
       "pct": 15
     },
     {
       "name": "C#",
       "color": "#7355dd",
-      "score": 0.8910670604978657,
+      "score": 0.8910386078261652,
       "repos": 2,
       "pct": 14
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "score": 0.455475958383839,
+      "score": 0.4554617991154096,
       "repos": 4,
       "pct": 7
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
-      "score": 0.2766292833568538,
+      "score": 0.276616967488573,
       "repos": 1,
       "pct": 4
     }
